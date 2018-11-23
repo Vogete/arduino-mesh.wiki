@@ -5,7 +5,7 @@
 - At least 1 tactile button per board
 - MicroUSB data cable to power and program the Arduino boards
 
-**IMPORTANT**: The tactile buttons should be connected to the **ground** (GND) and not to the 5V pin as it is on the diagram, since the code has been changed to use the `INPUT_PULLUP` method.
+**IMPORTANT**: The tactile buttons should be connected to the **ground** (GND) and not to the 5V pin, since the code has been changed to use the `INPUT_PULLUP` method.
 
 ## Wiring
-![wiring](https://user-images.githubusercontent.com/16021671/48958667-fcae9980-ef60-11e8-9558-75b6b06c2833.png)
+![wiring_new](https://user-images.githubusercontent.com/16021671/48959149-e0f8c280-ef63-11e8-9603-62200ff858f4.png)
