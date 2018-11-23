@@ -1,1 +1,3 @@
-Welcome to the arduino-mesh wiki!
+This project explores the potentials of wireless mesh networking, and the simplification of expanding them. The aim of the project is to create a proof of concept that can be later refined to be an Arduino library, on an extension of the existing easyMesh  library. The potentials of such a process will be dis-cussed alongside with the drawbacks and security challenges. The project is designed for the ESP8266 chip, and Arduino based WeMos D1 Mini board, and its aim to create easy scalability while maintaining low cost.
+
+The project was developed for the Programming Interactive Experiences MSc course at Roskilde University. The full paper will be uploaded soon! :)
